@@ -1,7 +1,4 @@
 #include <Arduino.h>
-#include "Ps3Controller.h"
-
-#define PS3_ADDR "2C:81:58:A1:A1:07"
 
 int8_t current_pointer_index = 0;
 
